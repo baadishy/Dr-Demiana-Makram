@@ -1,0 +1,1172 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Demiana Makram | Family Planning & Reproductive Health Consultant</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'serif': ['Cormorant Garamond', 'serif'],
+                        'sans': ['Montserrat', 'sans-serif'],
+                    },
+                    colors: {
+                        feminine: {
+                            50: '#fdf2f8',
+                            100: '#fce7f3',
+                            200: '#fbcfe8',
+                            300: '#f9a8d4',
+                            400: '#f472b6',
+                            500: '#ec4899',
+                            600: '#db2777',
+                            700: '#be185d',
+                            800: '#9d174d',
+                            900: '#831843',
+                        },
+                        rose: {
+                            50: '#fff1f2',
+                            100: '#ffe4e6',
+                            200: '#fecdd3',
+                            300: '#fda4af',
+                            400: '#fb7185',
+                            500: '#f43f5e',
+                            600: '#e11d48',
+                            700: '#be123c',
+                            800: '#9f1239',
+                            900: '#881337',
+                        },
+                        gold: {
+                            50: '#fffbeb',
+                            100: '#fef3c7',
+                            200: '#fde68a',
+                            300: '#fcd34d',
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                            600: '#d97706',
+                            700: '#b45309',
+                            800: '#92400e',
+                            900: '#78350f',
+                        },
+                        lavender: {
+                            50: '#f5f3ff',
+                            100: '#ede9fe',
+                            200: '#ddd6fe',
+                            300: '#c4b5fd',
+                            400: '#a78bfa',
+                            500: '#8b5cf6',
+                            600: '#7c3aed',
+                            700: '#6d28d9',
+                            800: '#5b21b6',
+                            900: '#4c1d95',
+                        }
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'float-delayed': 'float 6s ease-in-out infinite 3s',
+                        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'spin-slow': 'spin 12s linear infinite',
+                        'sway': 'sway 6s ease-in-out infinite',
+                        'bloom': 'bloom 3s ease-out forwards',
+                        'shimmer': 'shimmer 2s linear infinite',
+                        'fade-in-up': 'fadeInUp 0.8s ease-out forwards',
+                        'slide-in-left': 'slideInLeft 0.8s ease-out forwards',
+                        'scale-in': 'scaleIn 0.6s ease-out forwards',
+                        'gentle-bounce': 'gentleBounce 2s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0) rotate(0deg)' },
+                            '50%': { transform: 'translateY(-20px) rotate(5deg)' },
+                        },
+                        sway: {
+                            '0%, 100%': { transform: 'rotate(-5deg)' },
+                            '50%': { transform: 'rotate(5deg)' },
+                        },
+                        bloom: {
+                            '0%': { transform: 'scale(0)', opacity: '0' },
+                            '50%': { transform: 'scale(1.1)', opacity: '0.8' },
+                            '100%': { transform: 'scale(1)', opacity: '1' },
+                        },
+                        shimmer: {
+                            '0%': { backgroundPosition: '-200% 0' },
+                            '100%': { backgroundPosition: '200% 0' },
+                        },
+                        fadeInUp: {
+                            '0%': { opacity: '0', transform: 'translateY(30px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        },
+                        slideInLeft: {
+                            '0%': { opacity: '0', transform: 'translateX(-50px)' },
+                            '100%': { opacity: '1', transform: 'translateX(0)' },
+                        },
+                        scaleIn: {
+                            '0%': { opacity: '0', transform: 'scale(0.9)' },
+                            '100%': { opacity: '1', transform: 'scale(1)' },
+                        },
+                        gentleBounce: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass-feminine {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+        
+        .text-gradient-rose {
+            background: linear-gradient(135deg, #ec4899 0%, #f43f5e 50%, #fbbf24 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .text-gradient-lavender {
+            background: linear-gradient(135deg, #8b5cf6 0%, #ec4899 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .hero-blob-feminine {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(60px);
+            opacity: 0.3;
+            animation: blob-feminine 8s infinite;
+        }
+        
+        @keyframes blob-feminine {
+            0% { transform: translate(0px, 0px) scale(1) rotate(0deg); }
+            33% { transform: translate(30px, -50px) scale(1.1) rotate(120deg); }
+            66% { transform: translate(-20px, 20px) scale(0.9) rotate(240deg); }
+            100% { transform: translate(0px, 0px) scale(1) rotate(360deg); }
+        }
+        
+        .card-feminine {
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            background: linear-gradient(135deg, rgba(255,255,255,0.9) 0%, rgba(255,255,255,0.7) 100%);
+            backdrop-filter: blur(10px);
+        }
+        
+        .card-feminine:hover {
+            transform: translateY(-15px) rotate(1deg);
+            box-shadow: 0 25px 50px -12px rgba(236, 72, 153, 0.25);
+        }
+        
+        .nav-link-feminine {
+            position: relative;
+        }
+        
+        .nav-link-feminine::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -4px;
+            left: 50%;
+            background: linear-gradient(90deg, #ec4899, #f43f5e);
+            transition: all 0.3s ease;
+            transform: translateX(-50%);
+            border-radius: 2px;
+        }
+        
+        .nav-link-feminine:hover::after {
+            width: 100%;
+        }
+        
+        .btn-feminine {
+            background: linear-gradient(135deg, #ec4899 0%, #f43f5e 100%);
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-feminine::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            transition: left 0.5s;
+        }
+        
+        .btn-feminine:hover::before {
+            left: 100%;
+        }
+        
+        .btn-feminine:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px -10px rgba(236, 72, 153, 0.5);
+        }
+        
+        .lotus-pattern {
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ec4899' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+        
+        .scroll-reveal-feminine {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 1s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .scroll-reveal-feminine.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .floral-border {
+            position: relative;
+        }
+        
+        .floral-border::before,
+        .floral-border::after {
+            content: '❀';
+            position: absolute;
+            color: #ec4899;
+            font-size: 1.5rem;
+            opacity: 0.5;
+        }
+        
+        .floral-border::before {
+            top: -10px;
+            left: -20px;
+        }
+        
+        .floral-border::after {
+            bottom: -10px;
+            right: -20px;
+            transform: rotate(180deg);
+        }
+        
+        .shimmer-bg {
+            background: linear-gradient(90deg, transparent 0%, rgba(255,255,255,0.4) 50%, transparent 100%);
+            background-size: 200% 100%;
+            animation: shimmer 2s infinite;
+        }
+        
+        .floating-heart {
+            animation: float 4s ease-in-out infinite;
+        }
+        
+        .floating-flower {
+            animation: sway 6s ease-in-out infinite;
+        }
+    </style>
+<base target="_blank">
+</head>
+<body class="font-sans text-gray-700 bg-gradient-to-br from-feminine-50 via-white to-rose-50 overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 transition-all duration-500" id="navbar">
+        <div class="glass-feminine shadow-sm border-b border-feminine-100">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex justify-between items-center h-24">
+                    <div class="flex items-center space-x-3 group cursor-pointer">
+                        <div class="w-12 h-12 rounded-full bg-gradient-to-br from-feminine-400 to-rose-500 flex items-center justify-center text-white text-xl shadow-lg group-hover:scale-110 transition-transform duration-300">
+                            <i class="fas fa-venus"></i>
+                        </div>
+                        <div>
+                            <span class="font-serif text-2xl font-bold text-gray-800 block leading-none">Dr. Demiana Makram</span>
+                            <span class="text-xs text-feminine-600 font-medium tracking-wider uppercase">Women's Health Expert</span>
+                        </div>
+                    </div>
+                    
+                    <div class="hidden md:flex items-center space-x-10">
+                        <a href="#home" class="nav-link-feminine text-gray-600 hover:text-feminine-600 font-medium transition-colors text-sm tracking-wide">Home</a>
+                        <a href="#about" class="nav-link-feminine text-gray-600 hover:text-feminine-600 font-medium transition-colors text-sm tracking-wide">About</a>
+                        <a href="#services" class="nav-link-feminine text-gray-600 hover:text-feminine-600 font-medium transition-colors text-sm tracking-wide">Services</a>
+                        <a href="#testimonials" class="nav-link-feminine text-gray-600 hover:text-feminine-600 font-medium transition-colors text-sm tracking-wide">Stories</a>
+                        <a href="#contact" class="px-8 py-3 btn-feminine text-white rounded-full font-medium text-sm tracking-wide shadow-lg hover:shadow-xl transition-all">
+                            Book Consultation
+                        </a>
+                    </div>
+                    
+                    <button class="md:hidden text-feminine-600 hover:text-feminine-800 transition-colors" onclick="toggleMobileMenu()">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden glass-feminine border-t border-feminine-100">
+            <div class="px-6 pt-4 pb-8 space-y-3">
+                <a href="#home" class="block px-4 py-3 text-gray-600 hover:text-feminine-600 hover:bg-feminine-50 rounded-xl transition-colors">Home</a>
+                <a href="#about" class="block px-4 py-3 text-gray-600 hover:text-feminine-600 hover:bg-feminine-50 rounded-xl transition-colors">About</a>
+                <a href="#services" class="block px-4 py-3 text-gray-600 hover:text-feminine-600 hover:bg-feminine-50 rounded-xl transition-colors">Services</a>
+                <a href="#testimonials" class="block px-4 py-3 text-gray-600 hover:text-feminine-600 hover:bg-feminine-50 rounded-xl transition-colors">Stories</a>
+                <a href="#contact" class="block px-4 py-3 text-feminine-600 font-semibold">Book Consultation</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-screen flex items-center justify-center overflow-hidden pt-24 lotus-pattern">
+        <!-- Animated Background Blobs -->
+        <div class="hero-blob-feminine bg-feminine-300 w-96 h-96 top-20 -left-20" style="animation-delay: 0s;"></div>
+        <div class="hero-blob-feminine bg-rose-300 w-80 h-80 bottom-20 right-10" style="animation-delay: 2s;"></div>
+        <div class="hero-blob-feminine bg-lavender-300 w-64 h-64 top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2" style="animation-delay: 4s;"></div>
+        
+        <!-- Floating Decorative Elements -->
+        <div class="absolute top-32 left-10 text-feminine-200 text-5xl floating-flower opacity-40">
+            <i class="fas fa-spa"></i>
+        </div>
+        <div class="absolute top-1/3 right-20 text-rose-200 text-4xl floating-heart opacity-40" style="animation-delay: 1s;">
+            <i class="fas fa-heart"></i>
+        </div>
+        <div class="absolute bottom-32 left-1/4 text-feminine-200 text-6xl floating-flower opacity-30" style="animation-delay: 2s;">
+            <i class="fas fa-leaf"></i>
+        </div>
+        <div class="absolute top-20 right-1/3 text-rose-200 text-3xl floating-heart opacity-40" style="animation-delay: 1.5s;">
+            <i class="fas fa-star"></i>
+        </div>
+        <div class="absolute bottom-20 right-1/4 text-lavender-200 text-5xl floating-flower opacity-30" style="animation-delay: 0.5s;">
+            <i class="fas fa-seedling"></i>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-16 items-center">
+            <!-- Text Content -->
+            <div class="text-center md:text-left space-y-8 animate-fade-in-up">
+                <div class="inline-flex items-center space-x-2 px-5 py-2 rounded-full bg-feminine-100 text-feminine-700 font-medium text-sm mb-2 shadow-sm">
+                    <span class="w-2 h-2 rounded-full bg-rose-500 animate-pulse"></span>
+                    <span class="tracking-wide">Family Planning & Reproductive Health</span>
+                </div>
+                
+                <h1 class="font-serif text-5xl md:text-7xl font-bold text-gray-800 leading-tight">
+                    Empowering Women Through <span class="text-gradient-rose">Compassionate Care</span>
+                </h1>
+                
+                <p class="text-xl text-gray-600 max-w-lg mx-auto md:mx-0 leading-relaxed font-light">
+                    Dr. Demiana Makram offers <span class="font-semibold text-feminine-600">24 years</span> of dedicated expertise in family planning and reproductive health, providing confidential, personalized care for every stage of womanhood.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start pt-4">
+                    <a href="#contact" class="px-10 py-4 btn-feminine text-white rounded-full font-semibold text-lg shadow-xl hover:shadow-2xl transition-all duration-300 flex items-center justify-center space-x-3 group">
+                        <span>Schedule Private Consultation</span>
+                        <i class="fas fa-arrow-right group-hover:translate-x-2 transition-transform"></i>
+                    </a>
+                    <a href="#services" class="px-10 py-4 border-2 border-feminine-300 text-feminine-700 rounded-full font-semibold text-lg hover:border-feminine-500 hover:bg-feminine-50 transition-all duration-300 flex items-center justify-center group">
+                        <span>Our Services</span>
+                        <i class="fas fa-chevron-down ml-2 group-hover:translate-y-1 transition-transform"></i>
+                    </a>
+                </div>
+
+                <!-- Trust Indicators -->
+                <div class="flex items-center justify-center md:justify-start space-x-8 pt-8 border-t border-feminine-100 mt-8">
+                    <div class="flex items-center space-x-2 text-gray-500">
+                        <i class="fas fa-shield-alt text-feminine-500"></i>
+                        <span class="text-sm">100% Confidential</span>
+                    </div>
+                    <div class="flex items-center space-x-2 text-gray-500">
+                        <i class="fas fa-user-md text-feminine-500"></i>
+                        <span class="text-sm">24 Years Experience</span>
+                    </div>
+                    <div class="flex items-center space-x-2 text-gray-500">
+                        <i class="fas fa-heart text-rose-500"></i>
+                        <span class="text-sm">Women-Centered</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hero Image Placeholder -->
+            <div class="relative animate-slide-in-left">
+                <div class="relative w-full max-w-md mx-auto">
+                    <!-- Decorative Frame -->
+                    <div class="absolute -inset-4 border-2 border-feminine-200 rounded-[3rem] transform rotate-3"></div>
+                    <div class="absolute -inset-4 border-2 border-rose-200 rounded-[3rem] transform -rotate-3"></div>
+                    
+                    <!-- Image Container -->
+                    <div class="relative rounded-[2.5rem] overflow-hidden shadow-2xl bg-gradient-to-br from-feminine-100 to-rose-100 aspect-[4/5] flex items-center justify-center group">
+                        <div class="absolute inset-0 bg-gradient-to-t from-feminine-900/10 to-transparent z-10"></div>
+                        
+                        <!-- Placeholder for Dr. Demiana's Photo -->
+                        <div class="text-center p-8">
+                            <div class="w-32 h-32 mx-auto mb-6 rounded-full bg-gradient-to-br from-feminine-300 to-rose-300 flex items-center justify-center text-white text-6xl shadow-lg group-hover:scale-110 transition-transform duration-500">
+                                <i class="fas fa-user-md"></i>
+                            </div>
+                            <p class="text-feminine-700 font-serif text-2xl italic">Dr. Demiana Makram</p>
+                            <p class="text-feminine-500 text-sm mt-2">Add your photo here</p>
+                        </div>
+                        
+                        <!-- Floating Badge -->
+                        <div class="absolute bottom-8 left-6 right-6 glass-feminine rounded-2xl p-5 z-20 animate-float shadow-lg">
+                            <div class="flex items-center space-x-4">
+                                <div class="w-14 h-14 rounded-full bg-gradient-to-br from-feminine-400 to-rose-400 flex items-center justify-center text-white text-2xl shadow-md">
+                                    <i class="fas fa-award"></i>
+                                </div>
+                                <div>
+                                    <div class="font-bold text-gray-800 text-lg">Certified Expert</div>
+                                    <div class="text-sm text-feminine-600">Family Planning Specialist</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <a href="#about" class="text-feminine-400 hover:text-feminine-600 transition-colors">
+                <i class="fas fa-chevron-down text-2xl"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-white relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-feminine-50 to-transparent opacity-60"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid md:grid-cols-2 gap-20 items-center">
+                <div class="order-2 md:order-1 space-y-8 scroll-reveal-feminine">
+                    <div class="inline-flex items-center space-x-2 text-feminine-600 font-semibold tracking-wider uppercase text-sm">
+                        <i class="fas fa-venus text-lg"></i>
+                        <span>About Dr. Demiana</span>
+                    </div>
+                    
+                    <h2 class="font-serif text-4xl md:text-5xl font-bold text-gray-800 leading-tight floral-border inline-block">
+                        Dedicated to <span class="text-gradient-lavender">Women's Health</span> & Dignity
+                    </h2>
+                    
+                    <div class="space-y-6 text-lg text-gray-600 leading-relaxed font-light">
+                        <p>
+                            With <span class="font-semibold text-feminine-600">24 years</span> of specialized experience in family planning and reproductive health, Dr. Demiana Makram has become a trusted name in women's healthcare. Her practice is built on a foundation of compassion, confidentiality, and clinical excellence.
+                        </p>
+                        <p>
+                            Dr. Demiana believes that every woman deserves access to comprehensive reproductive health services in a safe, non-judgmental environment. Her holistic approach addresses not just physical health, but emotional and psychological wellbeing.
+                        </p>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-6 pt-6">
+                        <div class="flex items-start space-x-4 group p-4 rounded-2xl hover:bg-feminine-50 transition-colors">
+                            <div class="w-12 h-12 rounded-xl bg-feminine-100 flex items-center justify-center text-feminine-600 group-hover:bg-feminine-500 group-hover:text-white transition-all duration-300 shadow-sm">
+                                <i class="fas fa-hand-holding-heart text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800 mb-1">Compassionate Care</h4>
+                                <p class="text-sm text-gray-500">Judgment-free environment</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4 group p-4 rounded-2xl hover:bg-rose-50 transition-colors">
+                            <div class="w-12 h-12 rounded-xl bg-rose-100 flex items-center justify-center text-rose-600 group-hover:bg-rose-500 group-hover:text-white transition-all duration-300 shadow-sm">
+                                <i class="fas fa-lock text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800 mb-1">Total Privacy</h4>
+                                <p class="text-sm text-gray-500">Strict confidentiality</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4 group p-4 rounded-2xl hover:bg-lavender-50 transition-colors">
+                            <div class="w-12 h-12 rounded-xl bg-lavender-100 flex items-center justify-center text-lavender-600 group-hover:bg-lavender-500 group-hover:text-white transition-all duration-300 shadow-sm">
+                                <i class="fas fa-graduation-cap text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800 mb-1">Expert Knowledge</h4>
+                                <p class="text-sm text-gray-500">Latest medical advances</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4 group p-4 rounded-2xl hover:bg-gold-50 transition-colors">
+                            <div class="w-12 h-12 rounded-xl bg-gold-100 flex items-center justify-center text-gold-600 group-hover:bg-gold-500 group-hover:text-white transition-all duration-300 shadow-sm">
+                                <i class="fas fa-clock text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800 mb-1">Flexible Hours</h4>
+                                <p class="text-sm text-gray-500">Evening appointments</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-6">
+                        <a href="#contact" class="inline-flex items-center space-x-3 text-feminine-600 font-semibold hover:text-feminine-800 transition-colors group text-lg">
+                            <span>Begin Your Journey</span>
+                            <i class="fas fa-arrow-right group-hover:translate-x-3 transition-transform"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="order-1 md:order-2 scroll-reveal-feminine">
+                    <div class="relative">
+                        <div class="absolute -top-6 -left-6 w-32 h-32 bg-feminine-100 rounded-full opacity-60 blur-2xl"></div>
+                        <div class="absolute -bottom-6 -right-6 w-40 h-40 bg-rose-100 rounded-full opacity-60 blur-2xl"></div>
+                        
+                        <div class="relative rounded-3xl overflow-hidden shadow-2xl bg-gradient-to-br from-feminine-50 to-rose-50 aspect-[4/5] flex items-center justify-center">
+                            <div class="text-center p-12">
+                                <div class="w-40 h-40 mx-auto mb-8 rounded-full bg-gradient-to-br from-feminine-200 to-rose-200 flex items-center justify-center text-feminine-600 text-8xl shadow-inner">
+                                    <i class="fas fa-user-nurse"></i>
+                                </div>
+                                <p class="text-feminine-800 font-serif text-3xl mb-2">Dr. Demiana Makram</p>
+                                <p class="text-feminine-600">Professional Photo Placeholder</p>
+                            </div>
+                        </div>
+
+                        <!-- Experience Badge -->
+                        <div class="absolute -bottom-8 -left-8 bg-white rounded-2xl shadow-xl p-6 animate-float border border-feminine-100">
+                            <div class="text-5xl font-serif font-bold text-gradient-rose mb-1">24</div>
+                            <div class="text-gray-600 font-medium">Years of<br>Excellence</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 bg-gradient-to-br from-feminine-50 via-white to-rose-50 relative overflow-hidden lotus-pattern">
+        <div class="absolute top-20 right-0 w-96 h-96 bg-feminine-200 rounded-full filter blur-3xl opacity-20"></div>
+        <div class="absolute bottom-20 left-0 w-96 h-96 bg-rose-200 rounded-full filter blur-3xl opacity-20"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-20 scroll-reveal-feminine">
+                <span class="inline-block px-6 py-2 rounded-full bg-white text-feminine-600 font-medium text-sm mb-6 shadow-sm border border-feminine-100 tracking-wide">Our Services</span>
+                <h2 class="font-serif text-4xl md:text-6xl font-bold text-gray-800 mb-6">Comprehensive <span class="text-gradient-rose">Women's Health</span> Services</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto font-light leading-relaxed">Personalized care tailored to your unique needs, delivered with expertise and empathy in a confidential setting.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service Card 1 -->
+                <div class="card-feminine rounded-3xl p-8 shadow-lg border border-feminine-100 scroll-reveal-feminine group">
+                    <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-feminine-400 to-feminine-600 flex items-center justify-center text-white text-2xl mb-6 shadow-lg group-hover:scale-110 group-hover:rotate-6 transition-all duration-300">
+                        <i class="fas fa-baby-carriage"></i>
+                    </div>
+                    <h3 class="text-2xl font-serif font-bold text-gray-800 mb-4">Family Planning</h3>
+                    <p class="text-gray-600 mb-6 font-light leading-relaxed">Comprehensive contraceptive counseling and fertility planning services tailored to your life goals and health needs.</p>
+                    <ul class="space-y-3 text-sm text-gray-500">
+                        <li class="flex items-center"><i class="fas fa-check-circle text-feminine-500 mr-3"></i> Contraceptive options</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle text-feminine-500 mr-3"></i> Fertility awareness</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle text-feminine-500 mr-3"></i> Preconception counseling</li>
+                    </ul>
+                </div>
+
+                <!-- Service Card 2 -->
+                <div class="card-feminine rounded-3xl p-8 shadow-lg border border-feminine-100 scroll-reveal-feminine group" style="transition-delay: 100ms;">
+                    <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-rose-400 to-rose-600 flex items-center justify-center text-white text-2xl mb-6 shadow-lg group-hover:scale-110 group-hover:rotate-6 transition-all duration-300">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3 class="text-2xl font-serif font-bold text-gray-800 mb-4">Reproductive Health</h3>
+                    <p class="text-gray-600 mb-6 font-light leading-relaxed">Complete reproductive healthcare including screenings, treatments, and preventive care for optimal wellbeing.</p>
+                    <ul class="space-y-3 text-sm text-gray-500">
+                        <li class="flex items-center"><i class="fas fa-check-circle text-rose-500 mr-3"></i> Annual examinations</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle text-rose-500 mr-3"></i> Pap smears & HPV testing</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle text-rose-500 mr-3"></i> STI screening</li>
+                    </ul>
+                </div>
+
+                <!-- Service Card 3 -->
+                <div class="card-feminine rounded-3xl p-8 shadow-lg border border-feminine-100 scroll-reveal-feminine group" style="transition-delay: 200ms;">
+                    <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-lavender-400 to-lavender-600 flex items-center justify-center text-white text-2xl mb-6 shadow-lg group-hover:scale-110 group-hover:rotate-6 transition-all duration-300">
+                        <i class="fas fa-female"></i>
+                    </div>
+                    <h3 class="text-2xl font-serif font-bold text-gray-800 mb-4">Gynecological Care</h3>
+                    <p class="text-gray-600 mb-6 font-light leading-relaxed">Expert diagnosis and treatment of gynecological conditions with minimally invasive approaches.</p>
+                    <ul class="space-y-3 text-sm text-gray-500">
+                        <li class="flex items-center"><i class="fas fa-check-circle text-lavender-500 mr-3"></i> Menstrual disorders</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle text-lavender-500 mr-3"></i> Pelvic pain management</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle text-lavender-500 mr-3"></i> Menopause support</li>
+                    </ul>
+                </div>
+
+                <!-- Service Card 4 -->
+                <div class="card-feminine rounded-3xl p-8 shadow-lg border border-feminine-100 scroll-reveal-feminine group">
+                    <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-gold-400 to-gold-600 flex items-center justify-center text-white text-2xl mb-6 shadow-lg group-hover:scale-110 group-hover:rotate-6 transition-all duration-300">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                    <h3 class="text-2xl font-serif font-bold text-gray-800 mb-4">Fertility Services</h3>
+                    <p class="text-gray-600 mb-6 font-light leading-relaxed">Compassionate fertility evaluation and treatment options for couples trying to conceive.</p>
+                    <ul class="space-y-3 text-sm text-gray-500">
+                        <li class="flex items-center"><i class="fas fa-check-circle text-gold-500 mr-3"></i> Fertility testing</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle text-gold-500 mr-3"></i> Ovulation induction</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle text-gold-500 mr-3"></i> Referral coordination</li>
+                    </ul>
+                </div>
+
+                <!-- Service Card 5 -->
+                <div class="card-feminine rounded-3xl p-8 shadow-lg border border-feminine-100 scroll-reveal-feminine group" style="transition-delay: 100ms;">
+                    <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-teal-400 to-teal-600 flex items-center justify-center text-white text-2xl mb-6 shadow-lg group-hover:scale-110 group-hover:rotate-6 transition-all duration-300">
+                        <i class="fas fa-user-shield"></i>
+                    </div>
+                    <h3 class="text-2xl font-serif font-bold text-gray-800 mb-4">Sexual Health</h3>
+                    <p class="text-gray-600 mb-6 font-light leading-relaxed">Confidential sexual health services including education, screening, and treatment in a safe space.</p>
+                    <ul class="space-y-3 text-sm text-gray-500">
+                        <li class="flex items-center"><i class="fas fa-check-circle text-teal-500 mr-3"></i> Safe sex counseling</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle text-teal-500 mr-3"></i> STI prevention</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle text-teal-500 mr-3"></i> Sexual dysfunction</li>
+                    </ul>
+                </div>
+
+                <!-- Service Card 6 -->
+                <div class="card-feminine rounded-3xl p-8 shadow-lg border border-feminine-100 scroll-reveal-feminine group" style="transition-delay: 200ms;">
+                    <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-pink-400 to-pink-600 flex items-center justify-center text-white text-2xl mb-6 shadow-lg group-hover:scale-110 group-hover:rotate-6 transition-all duration-300">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3 class="text-2xl font-serif font-bold text-gray-800 mb-4">Counseling</h3>
+                    <p class="text-gray-600 mb-6 font-light leading-relaxed">Emotional support and guidance for reproductive decisions, pregnancy options, and women's health concerns.</p>
+                    <ul class="space-y-3 text-sm text-gray-500">
+                        <li class="flex items-center"><i class="fas fa-check-circle text-pink-500 mr-3"></i> Pregnancy options</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle text-pink-500 mr-3"></i> Postpartum support</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle text-pink-500 mr-3"></i> Emotional wellbeing</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-20 bg-gradient-to-r from-feminine-600 to-rose-600 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-0 left-0 w-full h-full" style="background-image: radial-gradient(circle at 2px 2px, white 1px, transparent 0); background-size: 30px 30px;"></div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div class="scroll-reveal-feminine">
+                    <div class="text-5xl font-serif font-bold text-white mb-2 counter" data-target="24">0</div>
+                    <div class="text-feminine-100 font-medium tracking-wider text-sm uppercase">Years Experience</div>
+                </div>
+                <div class="scroll-reveal-feminine" style="transition-delay: 100ms;">
+                    <div class="text-5xl font-serif font-bold text-white mb-2 counter" data-target="8000">0</div>
+                    <div class="text-feminine-100 font-medium tracking-wider text-sm uppercase">Women Counseled</div>
+                </div>
+                <div class="scroll-reveal-feminine" style="transition-delay: 200ms;">
+                    <div class="text-5xl font-serif font-bold text-white mb-2 counter" data-target="99">0</div>
+                    <div class="text-feminine-100 font-medium tracking-wider text-sm uppercase">% Satisfaction</div>
+                </div>
+                <div class="scroll-reveal-feminine" style="transition-delay: 300ms;">
+                    <div class="text-5xl font-serif font-bold text-white mb-2 counter" data-target="100">0</div>
+                    <div class="text-feminine-100 font-medium tracking-wider text-sm uppercase">% Confidential</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-24 bg-gray-50 relative overflow-hidden">
+        <!-- Decorative Background -->
+        <div class="absolute top-0 left-0 w-full h-full overflow-hidden">
+            <div class="absolute top-10 left-10 w-64 h-64 bg-feminine-200 rounded-full filter blur-3xl opacity-20 animate-pulse-slow"></div>
+            <div class="absolute bottom-10 right-10 w-96 h-96 bg-rose-200 rounded-full filter blur-3xl opacity-20 animate-pulse-slow" style="animation-delay: 2s;"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-16 scroll-reveal-feminine">
+                <span class="inline-block px-6 py-2 rounded-full bg-white text-feminine-600 font-medium text-sm mb-6 shadow-sm border border-feminine-100 tracking-wide">Patient Stories</span>
+                <h2 class="font-serif text-4xl md:text-5xl font-bold text-gray-800 mb-6">Words of <span class="text-gradient-rose">Trust</span> & <span class="text-gradient-lavender">Gratitude</span></h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto font-light">Real experiences from women who have found care, comfort, and confidence in our practice.</p>
+            </div>
+
+            <!-- Testimonials Container -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8" id="testimonials-container">
+                <!-- Testimonial Placeholder 1 -->
+                <div class="bg-white rounded-3xl p-8 shadow-lg border border-feminine-100 scroll-reveal-feminine hover:shadow-xl transition-all duration-300 group">
+                    <div class="flex items-center space-x-1 mb-6 text-gold-400 text-lg">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="h-32 flex items-center justify-center text-feminine-200 text-6xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p class="text-gray-400 text-center italic mb-8 font-light text-lg">"Add your testimonial here..."</p>
+                    <div class="flex items-center space-x-4 pt-6 border-t border-feminine-50">
+                        <div class="w-14 h-14 rounded-full bg-gradient-to-br from-feminine-300 to-rose-300 flex items-center justify-center text-white font-serif text-xl shadow-md">
+                            ?
+                        </div>
+                        <div>
+                            <div class="font-serif font-bold text-gray-800 text-lg">Patient Name</div>
+                            <div class="text-feminine-500 text-sm">Service Received</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial Placeholder 2 -->
+                <div class="bg-white rounded-3xl p-8 shadow-lg border border-feminine-100 scroll-reveal-feminine hover:shadow-xl transition-all duration-300 group" style="transition-delay: 100ms;">
+                    <div class="flex items-center space-x-1 mb-6 text-gold-400 text-lg">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="h-32 flex items-center justify-center text-rose-200 text-6xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p class="text-gray-400 text-center italic mb-8 font-light text-lg">"Add your testimonial here..."</p>
+                    <div class="flex items-center space-x-4 pt-6 border-t border-feminine-50">
+                        <div class="w-14 h-14 rounded-full bg-gradient-to-br from-rose-300 to-feminine-300 flex items-center justify-center text-white font-serif text-xl shadow-md">
+                            ?
+                        </div>
+                        <div>
+                            <div class="font-serif font-bold text-gray-800 text-lg">Patient Name</div>
+                            <div class="text-rose-500 text-sm">Service Received</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial Placeholder 3 -->
+                <div class="bg-white rounded-3xl p-8 shadow-lg border border-feminine-100 scroll-reveal-feminine hover:shadow-xl transition-all duration-300 group" style="transition-delay: 200ms;">
+                    <div class="flex items-center space-x-1 mb-6 text-gold-400 text-lg">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="h-32 flex items-center justify-center text-lavender-200 text-6xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p class="text-gray-400 text-center italic mb-8 font-light text-lg">"Add your testimonial here..."</p>
+                    <div class="flex items-center space-x-4 pt-6 border-t border-feminine-50">
+                        <div class="w-14 h-14 rounded-full bg-gradient-to-br from-lavender-300 to-feminine-300 flex items-center justify-center text-white font-serif text-xl shadow-md">
+                            ?
+                        </div>
+                        <div>
+                            <div class="font-serif font-bold text-gray-800 text-lg">Patient Name</div>
+                            <div class="text-lavender-500 text-sm">Service Received</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial Placeholder 4 -->
+                <div class="bg-white rounded-3xl p-8 shadow-lg border border-feminine-100 scroll-reveal-feminine hover:shadow-xl transition-all duration-300 group">
+                    <div class="flex items-center space-x-1 mb-6 text-gold-400 text-lg">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="h-32 flex items-center justify-center text-gold-200 text-6xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p class="text-gray-400 text-center italic mb-8 font-light text-lg">"Add your testimonial here..."</p>
+                    <div class="flex items-center space-x-4 pt-6 border-t border-feminine-50">
+                        <div class="w-14 h-14 rounded-full bg-gradient-to-br from-gold-300 to-orange-300 flex items-center justify-center text-white font-serif text-xl shadow-md">
+                            ?
+                        </div>
+                        <div>
+                            <div class="font-serif font-bold text-gray-800 text-lg">Patient Name</div>
+                            <div class="text-gold-600 text-sm">Service Received</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial Placeholder 5 -->
+                <div class="bg-white rounded-3xl p-8 shadow-lg border border-feminine-100 scroll-reveal-feminine hover:shadow-xl transition-all duration-300 group" style="transition-delay: 100ms;">
+                    <div class="flex items-center space-x-1 mb-6 text-gold-400 text-lg">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="h-32 flex items-center justify-center text-teal-200 text-6xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p class="text-gray-400 text-center italic mb-8 font-light text-lg">"Add your testimonial here..."</p>
+                    <div class="flex items-center space-x-4 pt-6 border-t border-feminine-50">
+                        <div class="w-14 h-14 rounded-full bg-gradient-to-br from-teal-300 to-emerald-300 flex items-center justify-center text-white font-serif text-xl shadow-md">
+                            ?
+                        </div>
+                        <div>
+                            <div class="font-serif font-bold text-gray-800 text-lg">Patient Name</div>
+                            <div class="text-teal-600 text-sm">Service Received</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial Placeholder 6 -->
+                <div class="bg-white rounded-3xl p-8 shadow-lg border border-feminine-100 scroll-reveal-feminine hover:shadow-xl transition-all duration-300 group" style="transition-delay: 200ms;">
+                    <div class="flex items-center space-x-1 mb-6 text-gold-400 text-lg">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="h-32 flex items-center justify-center text-pink-200 text-6xl mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p class="text-gray-400 text-center italic mb-8 font-light text-lg">"Add your testimonial here..."</p>
+                    <div class="flex items-center space-x-4 pt-6 border-t border-feminine-50">
+                        <div class="w-14 h-14 rounded-full bg-gradient-to-br from-pink-300 to-rose-300 flex items-center justify-center text-white font-serif text-xl shadow-md">
+                            ?
+                        </div>
+                        <div>
+                            <div class="font-serif font-bold text-gray-800 text-lg">Patient Name</div>
+                            <div class="text-pink-500 text-sm">Service Received</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Add Testimonial Note -->
+            <div class="text-center mt-12">
+                <div class="inline-flex items-center space-x-2 px-6 py-3 bg-white rounded-full shadow-md border border-feminine-100 text-feminine-600">
+                    <i class="fas fa-info-circle"></i>
+                    <span class="text-sm">Click cards to add your testimonials</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Contact Section -->
+    <section id="contact" class="py-24 bg-white relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-1/3 h-full bg-gradient-to-l from-feminine-50 to-transparent opacity-50"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid md:grid-cols-2 gap-16">
+                <div class="scroll-reveal-feminine space-y-8">
+                    <div>
+                        <span class="inline-block px-6 py-2 rounded-full bg-feminine-100 text-feminine-700 font-medium text-sm mb-4 tracking-wide">Visit Us</span>
+                        <h2 class="font-serif text-4xl md:text-5xl font-bold text-gray-800 mb-6">Begin Your Journey to <span class="text-gradient-rose">Better Health</span></h2>
+                        <p class="text-lg text-gray-600 font-light leading-relaxed">Take the first step towards comprehensive women's healthcare. Our clinic provides a safe, welcoming environment for all your family planning and reproductive health needs.</p>
+                    </div>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start space-x-5 group p-5 rounded-2xl hover:bg-feminine-50 transition-all duration-300">
+                            <div class="w-14 h-14 rounded-xl bg-feminine-100 flex items-center justify-center text-feminine-600 group-hover:bg-feminine-500 group-hover:text-white transition-all duration-300 shadow-sm">
+                                <i class="fas fa-map-marker-alt text-2xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-serif font-bold text-gray-800 text-lg mb-1">Clinic Location</h4>
+                                <p class="text-gray-600 font-medium">Beside El Mohammadi Restaurant</p>
+                                <p class="text-gray-500 text-sm mt-1">Easy to find, comfortable setting</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-5 group p-5 rounded-2xl hover:bg-rose-50 transition-all duration-300">
+                            <div class="w-14 h-14 rounded-xl bg-rose-100 flex items-center justify-center text-rose-600 group-hover:bg-rose-500 group-hover:text-white transition-all duration-300 shadow-sm">
+                                <i class="fas fa-phone-alt text-2xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-serif font-bold text-gray-800 text-lg mb-1">Phone & WhatsApp</h4>
+                                <p class="text-gray-600 font-medium text-lg">+20 100 926 2877</p>
+                                <p class="text-gray-500 text-sm mt-1">Available for calls and messages</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-5 group p-5 rounded-2xl hover:bg-lavender-50 transition-all duration-300">
+                            <div class="w-14 h-14 rounded-xl bg-lavender-100 flex items-center justify-center text-lavender-600 group-hover:bg-lavender-500 group-hover:text-white transition-all duration-300 shadow-sm">
+                                <i class="fas fa-clock text-2xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-serif font-bold text-gray-800 text-lg mb-1">Working Hours</h4>
+                                <p class="text-gray-600">Saturday - Thursday: 10:00 AM - 8:00 PM</p>
+                                <p class="text-gray-600">Friday: By Appointment Only</p>
+                                <p class="text-gray-500 text-sm mt-1">Evening appointments available</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-5 group p-5 rounded-2xl hover:bg-gold-50 transition-all duration-300">
+                            <div class="w-14 h-14 rounded-xl bg-gold-100 flex items-center justify-center text-gold-600 group-hover:bg-gold-500 group-hover:text-white transition-all duration-300 shadow-sm">
+                                <i class="fas fa-lock text-2xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-serif font-bold text-gray-800 text-lg mb-1">Privacy Assured</h4>
+                                <p class="text-gray-600">100% Confidential consultations</p>
+                                <p class="text-gray-500 text-sm mt-1">Your privacy is our priority</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Social Links -->
+                    <div class="flex space-x-4 pt-4">
+                        <a href="#" class="w-12 h-12 rounded-full bg-feminine-100 flex items-center justify-center text-feminine-600 hover:bg-feminine-600 hover:text-white transition-all duration-300 shadow-sm hover:shadow-md">
+                            <i class="fab fa-facebook-f text-lg"></i>
+                        </a>
+                        <a href="#" class="w-12 h-12 rounded-full bg-feminine-100 flex items-center justify-center text-feminine-600 hover:bg-feminine-600 hover:text-white transition-all duration-300 shadow-sm hover:shadow-md">
+                            <i class="fab fa-whatsapp text-lg"></i>
+                        </a>
+                        <a href="#" class="w-12 h-12 rounded-full bg-feminine-100 flex items-center justify-center text-feminine-600 hover:bg-feminine-600 hover:text-white transition-all duration-300 shadow-sm hover:shadow-md">
+                            <i class="fab fa-instagram text-lg"></i>
+                        </a>
+                        <a href="#" class="w-12 h-12 rounded-full bg-feminine-100 flex items-center justify-center text-feminine-600 hover:bg-feminine-600 hover:text-white transition-all duration-300 shadow-sm hover:shadow-md">
+                            <i class="fas fa-envelope text-lg"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="scroll-reveal-feminine bg-gradient-to-br from-feminine-50 to-rose-50 rounded-3xl p-10 shadow-xl border border-feminine-100">
+                    <h3 class="font-serif text-2xl font-bold text-gray-800 mb-2">Book Your Consultation</h3>
+                    <p class="text-gray-600 mb-8 font-light">Fill out the form below and we'll contact you to confirm your appointment.</p>
+                    
+                    <form class="space-y-6" onsubmit="event.preventDefault(); alert('Thank you! Dr. Demiana will contact you shortly to confirm your appointment.');">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Full Name</label>
+                                <input type="text" class="w-full px-5 py-3 rounded-xl border border-feminine-200 focus:ring-2 focus:ring-feminine-400 focus:border-transparent transition-all outline-none bg-white/80" placeholder="Your name" required>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Age</label>
+                                <input type="number" class="w-full px-5 py-3 rounded-xl border border-feminine-200 focus:ring-2 focus:ring-feminine-400 focus:border-transparent transition-all outline-none bg-white/80" placeholder="Your age" required>
+                            </div>
+                        </div>
+                        
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Phone Number</label>
+                                <input type="tel" class="w-full px-5 py-3 rounded-xl border border-feminine-200 focus:ring-2 focus:ring-feminine-400 focus:border-transparent transition-all outline-none bg-white/80" placeholder="+20 100 000 0000" required>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Preferred Date</label>
+                                <input type="date" class="w-full px-5 py-3 rounded-xl border border-feminine-200 focus:ring-2 focus:ring-feminine-400 focus:border-transparent transition-all outline-none bg-white/80" required>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Service Needed</label>
+                            <select class="w-full px-5 py-3 rounded-xl border border-feminine-200 focus:ring-2 focus:ring-feminine-400 focus:border-transparent transition-all outline-none bg-white/80">
+                                <option>Select a service</option>
+                                <option>Family Planning Consultation</option>
+                                <option>Reproductive Health Check</option>
+                                <option>Fertility Counseling</option>
+                                <option>Gynecological Examination</option>
+                                <option>Pregnancy Planning</option>
+                                <option>Other Concerns</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Your Message (Optional)</label>
+                            <textarea rows="4" class="w-full px-5 py-3 rounded-xl border border-feminine-200 focus:ring-2 focus:ring-feminine-400 focus:border-transparent transition-all outline-none resize-none bg-white/80" placeholder="Tell us about your concerns or questions..."></textarea>
+                        </div>
+
+                        <div class="flex items-start space-x-3">
+                            <input type="checkbox" id="privacy" class="mt-1 w-5 h-5 rounded border-feminine-300 text-feminine-600 focus:ring-feminine-500" required>
+                            <label for="privacy" class="text-sm text-gray-600">I agree to the privacy policy and consent to being contacted regarding my appointment.</label>
+                        </div>
+
+                        <button type="submit" class="w-full py-4 btn-feminine text-white rounded-xl font-semibold text-lg shadow-lg hover:shadow-xl transition-all duration-300 flex items-center justify-center space-x-3 group">
+                            <span>Request Appointment</span>
+                            <i class="fas fa-paper-plane group-hover:translate-x-2 transition-transform"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="py-0 bg-gray-100">
+        <div class="w-full h-96 bg-gradient-to-br from-feminine-100 to-rose-100 flex items-center justify-center relative overflow-hidden">
+            <div class="absolute inset-0 lotus-pattern opacity-30"></div>
+            <div class="text-center z-10">
+                <div class="w-20 h-20 mx-auto mb-4 rounded-full bg-white flex items-center justify-center text-feminine-600 text-3xl shadow-lg animate-bounce">
+                    <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <h3 class="font-serif text-2xl font-bold text-gray-800 mb-2">Beside El Mohammadi Restaurant</h3>
+                <p class="text-gray-600 mb-4">Easy to locate, comfortable setting</p>
+                <a href="https://maps.google.com" target="_blank" class="inline-flex items-center space-x-2 px-6 py-3 bg-white rounded-full text-feminine-600 font-semibold shadow-md hover:shadow-lg transition-all hover:scale-105">
+                    <i class="fas fa-directions"></i>
+                    <span>Get Directions</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-16 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-5">
+            <div class="absolute top-0 left-0 w-full h-full lotus-pattern"></div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-2">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="w-12 h-12 rounded-full bg-gradient-to-br from-feminine-400 to-rose-500 flex items-center justify-center text-white text-xl shadow-lg">
+                            <i class="fas fa-venus"></i>
+                        </div>
+                        <div>
+                            <span class="font-serif text-2xl font-bold block">Dr. Demiana Makram</span>
+                            <span class="text-feminine-300 text-sm tracking-wider">Women's Health Expert</span>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 mb-6 max-w-md leading-relaxed font-light">Providing compassionate, confidential family planning and reproductive health services for women. Your health, dignity, and privacy are our highest priorities.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-feminine-600 hover:text-white transition-all duration-300">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-feminine-600 hover:text-white transition-all duration-300">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-feminine-600 hover:text-white transition-all duration-300">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="font-serif text-lg font-bold mb-6 text-feminine-300">Quick Links</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="#home" class="hover:text-feminine-300 transition-colors">Home</a></li>
+                        <li><a href="#about" class="hover:text-feminine-300 transition-colors">About Dr. Demiana</a></li>
+                        <li><a href="#services" class="hover:text-feminine-300 transition-colors">Our Services</a></li>
+                        <li><a href="#testimonials" class="hover:text-feminine-300 transition-colors">Patient Stories</a></li>
+                        <li><a href="#contact" class="hover:text-feminine-300 transition-colors">Book Appointment</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-serif text-lg font-bold mb-6 text-feminine-300">Contact</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li class="flex items-center space-x-3">
+                            <i class="fas fa-map-marker-alt text-feminine-500"></i>
+                            <span>Beside El Mohammadi Restaurant</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <i class="fas fa-phone text-feminine-500"></i>
+                            <span>+20 100 926 2877</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <i class="fas fa-clock text-feminine-500"></i>
+                            <span>Sat-Thu: 10AM - 8PM</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-500 text-sm">&copy; 2026 Dr. Demiana Makram. All rights reserved.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0 text-sm text-gray-500">
+                    <a href="#" class="hover:text-feminine-300 transition-colors">Privacy Policy</a>
+                    <a href="#" class="hover:text-feminine-300 transition-colors">Terms of Service</a>
+                    <a href="#" class="hover:text-feminine-300 transition-colors">Confidentiality Agreement</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" onclick="scrollToTop()" class="fixed bottom-8 right-8 w-14 h-14 bg-gradient-to-r from-feminine-500 to-rose-500 text-white rounded-full shadow-2xl opacity-0 invisible transition-all duration-300 hover:scale-110 z-50 flex items-center justify-center group">
+        <i class="fas fa-arrow-up group-hover:-translate-y-1 transition-transform"></i>
+    </button>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/201009262877" target="_blank" class="fixed bottom-8 left-8 w-14 h-14 bg-green-500 text-white rounded-full shadow-2xl hover:scale-110 transition-all duration-300 z-50 flex items-center justify-center animate-bounce">
+        <i class="fab fa-whatsapp text-2xl"></i>
+    </a>
+
+    <script>
+        // Mobile Menu Toggle
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+
+        // Navbar Scroll Effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            const backToTop = document.getElementById('backToTop');
+            
+            if (window.scrollY > 50) {
+                navbar.classList.add('shadow-md');
+            } else {
+                navbar.classList.remove('shadow-md');
+            }
+
+            if (window.scrollY > 500) {
+                backToTop.classList.remove('opacity-0', 'invisible');
+                backToTop.classList.add('opacity-100', 'visible');
+            } else {
+                backToTop.classList.add('opacity-0', 'invisible');
+                backToTop.classList.remove('opacity-100', 'visible');
+            }
+        });
+
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Scroll Reveal Animation
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    
+                    // Trigger counters if inside stats section
+                    const counters = entry.target.querySelectorAll('.counter');
+                    counters.forEach(counter => {
+                        const target = parseInt(counter.getAttribute('data-target'));
+                        animateCounter(counter, target);
+                    });
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.scroll-reveal-feminine').forEach((el) => observer.observe(el));
+
+        // Counter Animation
+        function animateCounter(element, target) {
+            let current = 0;
+            const increment = target / 50;
+            const timer = setInterval(() => {
+                current += increment;
+                if (current >= target) {
+                    element.textContent = target + (target > 100 ? '+' : '');
+                    clearInterval(timer);
+                } else {
+                    element.textContent = Math.floor(current);
+                }
+            }, 30);
+        }
+
+        // Smooth Scroll for Navigation Links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    document.getElementById('mobile-menu').classList.add('hidden');
+                }
+            });
+        });
+
+        // Parallax effect for hero blobs
+        document.addEventListener('mousemove', (e) => {
+            const blobs = document.querySelectorAll('.hero-blob-feminine');
+            const x = e.clientX / window.innerWidth;
+            const y = e.clientY / window.innerHeight;
+            
+            blobs.forEach((blob, index) => {
+                const speed = (index + 1) * 15;
+                blob.style.transform = `translate(${x * speed}px, ${y * speed}px) rotate(${x * 20}deg)`;
+            });
+        });
+
+        // Add click handlers to testimonial cards
+        document.querySelectorAll('#testimonials-container > div').forEach((card, index) => {
+            card.style.cursor = 'pointer';
+            card.addEventListener('click', () => {
+                alert(`Click "Add Testimonial" button below to edit testimonial #${index + 1}`);
+            });
+        });
+    </script>
+</body>
+</html>
